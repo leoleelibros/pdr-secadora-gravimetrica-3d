@@ -1,0 +1,6 @@
+# Archivos temporales y compilaciones locales
+*.pdf
+*.aux
+*.log
+.DS_Store
+Thumbs.db

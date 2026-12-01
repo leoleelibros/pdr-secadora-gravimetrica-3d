@@ -1,0 +1,211 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 590" width="960" height="590" font-family="Arial, Helvetica, sans-serif">
+  <rect x="0" y="0" width="960" height="590" fill="#FFFFFF" />
+  <defs>
+    <marker id="arrNavy" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#1B365D" />
+    </marker>
+    <marker id="arrAxis" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#334155" />
+    </marker>
+    <marker id="arrSlate" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#475569" />
+    </marker>
+    <marker id="arrRed" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#991B1B" />
+    </marker>
+    <marker id="arrAmber" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#B45309" />
+    </marker>
+    <marker id="arrGreen" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#166534" />
+    </marker>
+    <marker id="arrAxisStart" markerWidth="8" markerHeight="6" refX="1" refY="3" orient="auto">
+      <polygon points="8 0, 0 3, 8 6" fill="#334155" />
+    </marker>
+    <marker id="arrNavyStart" markerWidth="8" markerHeight="6" refX="1" refY="3" orient="auto">
+      <polygon points="8 0, 0 3, 8 6" fill="#1B365D" />
+    </marker>
+    <marker id="arrRedStart" markerWidth="8" markerHeight="6" refX="1" refY="3" orient="auto">
+      <polygon points="8 0, 0 3, 8 6" fill="#991B1B" />
+    </marker>
+    <pattern id="hatchASA" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="6" height="6" fill="#E2E8F0" />
+      <line x1="0" y1="0" x2="0" y2="6" stroke="#94A3B8" stroke-width="1.2" />
+    </pattern>
+    <pattern id="hatchFoam" width="8" height="8" patternUnits="userSpaceOnUse">
+      <rect width="8" height="8" fill="#F1F5F9" />
+      <line x1="0" y1="0" x2="8" y2="8" stroke="#94A3B8" stroke-width="0.9" />
+      <line x1="8" y1="0" x2="0" y2="8" stroke="#CBD5E1" stroke-width="0.9" />
+    </pattern>
+    <pattern id="hatchAl" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)">
+      <rect width="7" height="7" fill="#CBD5E1" />
+      <line x1="0" y1="0" x2="0" y2="7" stroke="#64748B" stroke-width="1.1" />
+    </pattern>
+  </defs>
+  <text x="480.0" y="24" fill="#0F172A" font-size="16" font-weight="bold" text-anchor="middle">DIAGRAMA DE BLOQUES DE LA ARQUITECTURA MECATRÓNICA INTEGRADA</text>
+  <line x1="20" y1="34" x2="940" y2="34" stroke="#1B365D" stroke-width="1.3" />
+  <rect x="18" y="44" width="924" height="132" rx="5" fill="#FFFBEB" fill-opacity="0.55" stroke="#B45309" stroke-width="1.3" stroke-dasharray="5,3" />
+  <text x="30" y="63" fill="#B45309" font-size="13" font-weight="bold">DOMINIO 1: POTENCIA AC/DC, REGULACIÓN RATIOMÉTRICA Y SEGURIDAD FÍSICA</text>
+  <rect x="28" y="72" width="146" height="84" rx="4" fill="#FFFFFF" stroke="#991B1B" stroke-width="1.5" />
+  <rect x="28" y="72" width="146" height="25" rx="3" fill="#F1F5F9" />
+  <line x1="28" y1="97" x2="174" y2="97" stroke="#CBD5E1" stroke-width="1" />
+  <rect x="28" y="72" width="146" height="3.5" rx="2" fill="#991B1B" />
+  <text x="101.0" y="90" fill="#991B1B" font-size="12.5" font-weight="bold" text-anchor="middle">Acometida AC</text>
+  <text x="101.0" y="115" fill="#0F172A" font-size="12" text-anchor="middle">IEC C14 + Tierra</text>
+  <text x="101.0" y="132" fill="#0F172A" font-size="12" text-anchor="middle">120 VAC / 60 Hz</text>
+  <text x="101.0" y="149" fill="#0F172A" font-size="12" text-anchor="middle">Fusible lento 3 A</text>
+  <rect x="196" y="72" width="146" height="84" rx="4" fill="#FFFFFF" stroke="#B45309" stroke-width="1.5" />
+  <rect x="196" y="72" width="146" height="25" rx="3" fill="#F1F5F9" />
+  <line x1="196" y1="97" x2="342" y2="97" stroke="#CBD5E1" stroke-width="1" />
+  <rect x="196" y="72" width="146" height="3.5" rx="2" fill="#B45309" />
+  <text x="269.0" y="90" fill="#B45309" font-size="12.5" font-weight="bold" text-anchor="middle">SMPS Aislada</text>
+  <text x="269.0" y="115" fill="#0F172A" font-size="12" text-anchor="middle">12 VDC / 2.0 A</text>
+  <text x="269.0" y="132" fill="#0F172A" font-size="12" text-anchor="middle">Aisl. galvánico</text>
+  <text x="269.0" y="149" fill="#0F172A" font-size="12" text-anchor="middle">Eficiencia &gt; 85%</text>
+  <rect x="364" y="72" width="178" height="84" rx="4" fill="#FFFFFF" stroke="#B45309" stroke-width="1.5" />
+  <rect x="364" y="72" width="178" height="25" rx="3" fill="#F1F5F9" />
+  <line x1="364" y1="97" x2="542" y2="97" stroke="#CBD5E1" stroke-width="1" />
+  <rect x="364" y="72" width="178" height="3.5" rx="2" fill="#B45309" />
+  <text x="453.0" y="90" fill="#B45309" font-size="12.5" font-weight="bold" text-anchor="middle">Regulación DC</text>
+  <text x="453.0" y="115" fill="#0F172A" font-size="12" text-anchor="middle">Buck 5 V + LDO 3.3 V</text>
+  <text x="453.0" y="132" fill="#0F172A" font-size="12" text-anchor="middle">AVDD (PSRR &gt; 60 dB)</text>
+  <text x="453.0" y="149" fill="#0F172A" font-size="12" text-anchor="middle">DVDD 3.3 V digital</text>
+  <rect x="568" y="72" width="188" height="84" rx="4" fill="#FFFFFF" stroke="#991B1B" stroke-width="1.5" />
+  <rect x="568" y="72" width="188" height="25" rx="3" fill="#F1F5F9" />
+  <line x1="568" y1="97" x2="756" y2="97" stroke="#CBD5E1" stroke-width="1" />
+  <rect x="568" y="72" width="188" height="3.5" rx="2" fill="#991B1B" />
+  <text x="662.0" y="90" fill="#991B1B" font-size="12.5" font-weight="bold" text-anchor="middle">SSR 25 A Zero-Cross</text>
+  <text x="662.0" y="115" fill="#0F172A" font-size="12" text-anchor="middle">Slow-PWM T<tspan dy="2" font-size="10">w</tspan><tspan dy="-2"> = 2.0 s</tspan></text>
+  <text x="662.0" y="132" fill="#0F172A" font-size="12" text-anchor="middle">120 ciclos / 240 semicic.</text>
+  <text x="662.0" y="149" fill="#0F172A" font-size="12" text-anchor="middle">Res. 0.83% / 0.42% (sin EMI)</text>
+  <rect x="778" y="72" width="154" height="84" rx="4" fill="#FFFFFF" stroke="#991B1B" stroke-width="1.5" />
+  <rect x="778" y="72" width="154" height="25" rx="3" fill="#F1F5F9" />
+  <line x1="778" y1="97" x2="932" y2="97" stroke="#CBD5E1" stroke-width="1" />
+  <rect x="778" y="72" width="154" height="3.5" rx="2" fill="#991B1B" />
+  <text x="855.0" y="90" fill="#991B1B" font-size="12.5" font-weight="bold" text-anchor="middle">PTC 120 W + KSD301</text>
+  <text x="855.0" y="115" fill="#0F172A" font-size="12" text-anchor="middle">Calefactor Curie</text>
+  <text x="855.0" y="132" fill="#0F172A" font-size="12" text-anchor="middle">KSD301 NC 95 °C</text>
+  <text x="855.0" y="149" fill="#0F172A" font-size="12" text-anchor="middle">Corte físico serie</text>
+  <line x1="174" y1="114" x2="194" y2="114" stroke="#991B1B" stroke-width="2" marker-end="url(#arrRed)" />
+  <line x1="342" y1="114" x2="362" y2="114" stroke="#B45309" stroke-width="2" marker-end="url(#arrAmber)" />
+  <line x1="756" y1="114" x2="776" y2="114" stroke="#991B1B" stroke-width="2" marker-end="url(#arrRed)" />
+  <path d="M 101 156 L 101 167 L 640 167 L 640 158" fill="none" stroke="#991B1B" stroke-width="2" marker-end="url(#arrRed)" />
+  <rect x="18" y="228" width="304" height="298" rx="5" fill="#F8FAFC" stroke="#334155" stroke-width="1.3" stroke-dasharray="5,3" />
+  <text x="30" y="247" fill="#1B365D" font-size="13" font-weight="bold">DOMINIO 2: INSTRUMENTACIÓN</text>
+  <rect x="28" y="256" width="116" height="88" rx="4" fill="#FFFFFF" stroke="#1B365D" stroke-width="1.5" />
+  <rect x="28" y="256" width="116" height="25" rx="3" fill="#F1F5F9" />
+  <line x1="28" y1="281" x2="144" y2="281" stroke="#CBD5E1" stroke-width="1" />
+  <rect x="28" y="256" width="116" height="3.5" rx="2" fill="#1B365D" />
+  <text x="86.0" y="274" fill="#1B365D" font-size="12.5" font-weight="bold" text-anchor="middle">Celda 2 kg</text>
+  <text x="86.0" y="303" fill="#0F172A" font-size="12" text-anchor="middle">Al 1.0 mV/V</text>
+  <text x="86.0" y="322" fill="#0F172A" font-size="12" text-anchor="middle">Zona fría &lt; 35 °C</text>
+  <rect x="162" y="256" width="150" height="88" rx="4" fill="#FFFFFF" stroke="#1B365D" stroke-width="1.5" />
+  <rect x="162" y="256" width="150" height="25" rx="3" fill="#F1F5F9" />
+  <line x1="162" y1="281" x2="312" y2="281" stroke="#CBD5E1" stroke-width="1" />
+  <rect x="162" y="256" width="150" height="3.5" rx="2" fill="#1B365D" />
+  <text x="237.0" y="274" fill="#1B365D" font-size="12.5" font-weight="bold" text-anchor="middle">TI ADS1232 (24-bit)</text>
+  <text x="237.0" y="299" fill="#0F172A" font-size="12" text-anchor="middle">PGA×128, 10 SPS</text>
+  <text x="237.0" y="316" fill="#0F172A" font-size="12" text-anchor="middle">18 nV RMS (115 pp)</text>
+  <text x="237.0" y="333" fill="#0F172A" font-size="12" text-anchor="middle">0.0174 g<tspan dy="2" font-size="9.5">pp</tspan><tspan dy="-2"> (N = 16)</tspan></text>
+  <line x1="144" y1="300" x2="160" y2="300" stroke="#475569" stroke-width="2" marker-end="url(#arrSlate)" />
+  <rect x="28" y="354" width="284" height="74" rx="4" fill="#FFFFFF" stroke="#1B365D" stroke-width="1.5" />
+  <rect x="28" y="354" width="284" height="25" rx="3" fill="#F1F5F9" />
+  <line x1="28" y1="379" x2="312" y2="379" stroke="#CBD5E1" stroke-width="1" />
+  <rect x="28" y="354" width="284" height="3.5" rx="2" fill="#1B365D" />
+  <text x="170.0" y="372" fill="#1B365D" font-size="12.5" font-weight="bold" text-anchor="middle">Sensirion SHT31-D (Cámara)</text>
+  <text x="170.0" y="397" fill="#0F172A" font-size="12" text-anchor="middle">±0.2 °C / ±2% HR | Máx. 125 °C</text>
+  <text x="170.0" y="414" fill="#0F172A" font-size="12" text-anchor="middle">Lazo PID + diagnóstico de purga</text>
+  <rect x="28" y="438" width="134" height="78" rx="4" fill="#FFFFFF" stroke="#475569" stroke-width="1.5" />
+  <rect x="28" y="438" width="134" height="25" rx="3" fill="#F1F5F9" />
+  <line x1="28" y1="463" x2="162" y2="463" stroke="#CBD5E1" stroke-width="1" />
+  <rect x="28" y="438" width="134" height="3.5" rx="2" fill="#475569" />
+  <text x="95.0" y="456" fill="#475569" font-size="12.5" font-weight="bold" text-anchor="middle">DS18B20 Viga</text>
+  <text x="95.0" y="481" fill="#0F172A" font-size="12" text-anchor="middle">1-Wire 0.06 °C</text>
+  <text x="95.0" y="498" fill="#0F172A" font-size="12" text-anchor="middle">Comp. térmica</text>
+  <rect x="178" y="438" width="134" height="78" rx="4" fill="#FFFFFF" stroke="#475569" stroke-width="1.5" />
+  <rect x="178" y="438" width="134" height="25" rx="3" fill="#F1F5F9" />
+  <line x1="178" y1="463" x2="312" y2="463" stroke="#CBD5E1" stroke-width="1" />
+  <rect x="178" y="438" width="134" height="3.5" rx="2" fill="#475569" />
+  <text x="245.0" y="456" fill="#475569" font-size="12.5" font-weight="bold" text-anchor="middle">NTC 100 kΩ</text>
+  <text x="245.0" y="481" fill="#0F172A" font-size="12" text-anchor="middle">β = 3950 K</text>
+  <text x="245.0" y="498" fill="#0F172A" font-size="12" text-anchor="middle">Límite PTC</text>
+  <rect x="376" y="228" width="248" height="298" rx="5" fill="#EFF6FF" stroke="#1B365D" stroke-width="1.6" />
+  <text x="500" y="247" fill="#1B365D" font-size="13" font-weight="bold" text-anchor="middle">DOMINIO 3: ESP32-WROOM-32</text>
+  <rect x="388" y="256" width="224" height="128" rx="4" fill="#FFFFFF" stroke="#1B365D" stroke-width="1.5" />
+  <rect x="388" y="256" width="224" height="25" rx="3" fill="#F1F5F9" />
+  <line x1="388" y1="281" x2="612" y2="281" stroke="#CBD5E1" stroke-width="1" />
+  <rect x="388" y="256" width="224" height="3.5" rx="2" fill="#1B365D" />
+  <text x="500.0" y="274" fill="#1B365D" font-size="12.5" font-weight="bold" text-anchor="middle">Core 1 — Tiempo Real</text>
+  <text x="500.0" y="299" fill="#0F172A" font-size="12" text-anchor="middle">PID térmico Slow-PWM</text>
+  <text x="500.0" y="317" fill="#0F172A" font-size="12" text-anchor="middle">Pausa fan 3.0 s al pesar</text>
+  <text x="500.0" y="335" fill="#0F172A" font-size="12" text-anchor="middle">Mediana → Comp. T → OLS</text>
+  <text x="500.0" y="353" fill="#0F172A" font-size="12" text-anchor="middle">Watchdog HW + corte</text>
+  <rect x="388" y="396" width="224" height="120" rx="4" fill="#FFFFFF" stroke="#475569" stroke-width="1.5" />
+  <rect x="388" y="396" width="224" height="25" rx="3" fill="#F1F5F9" />
+  <line x1="388" y1="421" x2="612" y2="421" stroke="#CBD5E1" stroke-width="1" />
+  <rect x="388" y="396" width="224" height="3.5" rx="2" fill="#475569" />
+  <text x="500.0" y="414" fill="#475569" font-size="12.5" font-weight="bold" text-anchor="middle">Core 0 — HMI y Red</text>
+  <text x="500.0" y="439" fill="#0F172A" font-size="12" text-anchor="middle">OLED 1.3 in + Encoder</text>
+  <text x="500.0" y="457" fill="#0F172A" font-size="12" text-anchor="middle">Perfiles PLA/TPU/PETG/PA</text>
+  <text x="500.0" y="475" fill="#0F172A" font-size="12" text-anchor="middle">Web local Wi-Fi / BLE</text>
+  <text x="500.0" y="493" fill="#0F172A" font-size="12" text-anchor="middle">Buzzer alerta fin ciclo</text>
+  <rect x="688" y="228" width="254" height="298" rx="5" fill="#F0FDF4" stroke="#166534" stroke-width="1.3" stroke-dasharray="5,3" />
+  <text x="700" y="247" fill="#166534" font-size="13" font-weight="bold">ACTUADORES Y HMI</text>
+  <rect x="700" y="256" width="230" height="78" rx="4" fill="#FFFFFF" stroke="#166534" stroke-width="1.5" />
+  <rect x="700" y="256" width="230" height="25" rx="3" fill="#F1F5F9" />
+  <line x1="700" y1="281" x2="930" y2="281" stroke="#CBD5E1" stroke-width="1" />
+  <rect x="700" y="256" width="230" height="3.5" rx="2" fill="#166534" />
+  <text x="815.0" y="274" fill="#166534" font-size="12.5" font-weight="bold" text-anchor="middle">Ventilador Axial 12 V</text>
+  <text x="815.0" y="299" fill="#0F172A" font-size="12" text-anchor="middle">Dual Ball Bearing (&gt; 50k h)</text>
+  <text x="815.0" y="316" fill="#0F172A" font-size="12" text-anchor="middle">PWM 25 kHz + pausa 3.0 s</text>
+  <rect x="700" y="346" width="230" height="78" rx="4" fill="#FFFFFF" stroke="#1B365D" stroke-width="1.5" />
+  <rect x="700" y="346" width="230" height="25" rx="3" fill="#F1F5F9" />
+  <line x1="700" y1="371" x2="930" y2="371" stroke="#CBD5E1" stroke-width="1" />
+  <rect x="700" y="346" width="230" height="3.5" rx="2" fill="#1B365D" />
+  <text x="815.0" y="364" fill="#1B365D" font-size="12.5" font-weight="bold" text-anchor="middle">Interfaz HMI Frontal</text>
+  <text x="815.0" y="389" fill="#0F172A" font-size="12" text-anchor="middle">OLED 1.3 in SH1106 (I2C)</text>
+  <text x="815.0" y="406" fill="#0F172A" font-size="12" text-anchor="middle">Encoder rotatorio + Buzzer</text>
+  <rect x="700" y="438" width="230" height="78" rx="4" fill="#FFFFFF" stroke="#475569" stroke-width="1.5" />
+  <rect x="700" y="438" width="230" height="25" rx="3" fill="#F1F5F9" />
+  <line x1="700" y1="463" x2="930" y2="463" stroke="#CBD5E1" stroke-width="1" />
+  <rect x="700" y="438" width="230" height="3.5" rx="2" fill="#475569" />
+  <text x="815.0" y="456" fill="#475569" font-size="12.5" font-weight="bold" text-anchor="middle">Enlace Termo-Mecánico</text>
+  <text x="815.0" y="481" fill="#0F172A" font-size="12" text-anchor="middle">Cuna ASA → PTFE (23.6 mW)</text>
+  <text x="815.0" y="498" fill="#0F172A" font-size="12" text-anchor="middle">Holgura 1.5 mm → Celda</text>
+  <path d="M 453 156 L 453 200 L 86 200 L 86 226" fill="none" stroke="#B45309" stroke-width="2" marker-end="url(#arrAmber)" />
+  <path d="M 237 200 L 237 226" fill="none" stroke="#B45309" stroke-width="2" marker-end="url(#arrAmber)" />
+  <circle cx="237" cy="200" r="3" fill="#B45309" />
+  <rect x="252" y="188" width="192" height="22" rx="3" fill="#FFFFFF" stroke="#B45309" stroke-width="1" />
+  <text x="348" y="203" fill="#B45309" font-size="12" font-weight="bold" text-anchor="middle">AVDD 3.3 V (Ratiométrico)</text>
+  <line x1="500" y1="156" x2="500" y2="226" stroke="#B45309" stroke-width="1.8" stroke-dasharray="4,3" marker-end="url(#arrAmber)" />
+  <rect x="472" y="190" width="56" height="19" rx="2" fill="#FFFFFF" />
+  <text x="500" y="204" fill="#B45309" font-size="12" font-weight="bold" text-anchor="middle">DVDD</text>
+  <path d="M 584 228 L 584 200 L 682 200 L 682 158" fill="none" stroke="#1B365D" stroke-width="2" marker-end="url(#arrNavy)" />
+  <rect x="592" y="188" width="84" height="22" rx="3" fill="#FFFFFF" stroke="#1B365D" stroke-width="1" />
+  <text x="634" y="203" fill="#1B365D" font-size="12" font-weight="bold" text-anchor="middle">Slow-PWM</text>
+  <line x1="312" y1="300" x2="386" y2="300" stroke="#1B365D" stroke-width="2" marker-end="url(#arrNavy)" />
+  <rect x="331" y="279" width="36" height="17" rx="2" fill="#FFFFFF" />
+  <text x="349" y="292" fill="#1B365D" font-size="12" font-weight="bold" text-anchor="middle">SPI</text>
+  <line x1="312" y1="366" x2="386" y2="366" stroke="#1B365D" stroke-width="2" marker-end="url(#arrNavy)" />
+  <rect x="333" y="345" width="32" height="17" rx="2" fill="#FFFFFF" />
+  <text x="349" y="358" fill="#1B365D" font-size="12" font-weight="bold" text-anchor="middle">I2C</text>
+  <path d="M 312 477 L 360 477 L 360 380 L 386 380" fill="none" stroke="#475569" stroke-width="1.8" marker-end="url(#arrSlate)" />
+  <rect x="321" y="483" width="56" height="30" rx="2" fill="#FFFFFF" />
+  <text x="349" y="496" fill="#475569" font-size="12" font-weight="bold" text-anchor="middle">1-Wire</text>
+  <text x="349" y="510" fill="#475569" font-size="12" font-weight="bold" text-anchor="middle">/ ADC</text>
+  <line x1="612" y1="295" x2="698" y2="295" stroke="#166534" stroke-width="2" marker-end="url(#arrGreen)" />
+  <rect x="630" y="274" width="50" height="17" rx="2" fill="#FFFFFF" />
+  <text x="655" y="287" fill="#166534" font-size="12" font-weight="bold" text-anchor="middle">25 kHz</text>
+  <line x1="612" y1="412" x2="698" y2="412" stroke="#1B365D" stroke-width="2" marker-end="url(#arrNavy)" />
+  <rect x="628" y="391" width="54" height="17" rx="2" fill="#FFFFFF" />
+  <text x="655" y="404" fill="#1B365D" font-size="12" font-weight="bold" text-anchor="middle">I2C/IO</text>
+  <rect x="18" y="538" width="924" height="38" rx="4" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.1" />
+  <line x1="36" y1="557" x2="60" y2="557" stroke="#991B1B" stroke-width="3" />
+  <text x="68" y="561" fill="#0F172A" font-size="12">Potencia AC 120 V / Fail-Safe</text>
+  <line x1="276" y1="557" x2="300" y2="557" stroke="#B45309" stroke-width="3" />
+  <text x="308" y="561" fill="#0F172A" font-size="12">Alimentación DC / AVDD 3.3 V</text>
+  <line x1="514" y1="557" x2="538" y2="557" stroke="#1B365D" stroke-width="3" />
+  <text x="546" y="561" fill="#0F172A" font-size="12">Buses digitales (SPI / I2C / Slow-PWM)</text>
+  <line x1="778" y1="557" x2="802" y2="557" stroke="#166534" stroke-width="3" />
+  <text x="810" y="561" fill="#0F172A" font-size="12">Control PWM ventilador</text>
+</svg>
